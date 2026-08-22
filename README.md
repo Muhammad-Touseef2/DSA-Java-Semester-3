@@ -1,108 +1,79 @@
-# DSA-Java-Semester-3
-Data Structures and Algorithms implemented in Java — Semester 3 coursework and practice.
-DSA Java --- Semester 3
 
-A professional learning repository for Data Structures and Algorithms
-implemented in Java, created for Semester 3 university coursework,
-homework, and practice.
+# Data Structures & Algorithms in Java — Semester 3
 
-👨‍💻 About
+![Java](https://img.shields.io/badge/Language-Java-orange?logo=openjdk)
+![Semester](https://img.shields.io/badge/Semester-3-blue)
+![License](https://img.shields.io/github/license/Muhammad-Touseef2/DSA-Java-Semester-3)
+![Stars](https://img.shields.io/github/stars/Muhammad-Touseef2/DSA-Java-Semester-3?style=social)
 
-This repository contains my implementations, practice programs, and
-coursework related to Data Structures and Algorithms using Java.
+## 📖 About
 
-Student: Muhammad Touseef
+This repository contains my Java solutions, notes, and implementations from my **3rd Semester Data Structures & Algorithms (DSA)** course. It includes code written during class sessions as well as homework assignments, and serves as a personal learning resource for practicing fundamental data structures and algorithms while sharpening problem-solving skills.
 
-University: Mehran University of Engineering and Technology
-(MUET), Jamshoro
+## ✅ Topics Covered
 
-Semester: 3
+Currently implemented:
 
-Language: Java
+- Arrays
+- 2D Arrays
+- Binary Search
+- Linked Lists
+- Stack
 
-Purpose: University coursework, homework, and practice
+Planned / upcoming topics:
 
-Professor: Sir Mohsin Memon
+- Queues
+- Trees
+- Hash Tables
+- Graphs
+- Sorting Algorithms
+- Searching Algorithms
+- Recursion
+- ...and more, as the semester progresses
 
-GitHub: Muhammad-Touseef2
+## 📂 Repository Structure
 
-📚 Topics Covered
-
-The topics are organized in the order I am studying them:
-
-Arrays
-
-Searching
-
-Linear Search
-
-Binary Search
-
-Linked Lists
-
-Stacks
-
-Queues
-
-Recursion
-
-Sorting
-
-Trees
-
-Graphs
-
-Hashing
-
-More implementations and practice problems will be added as the course
-progresses.
-
-📁 Repository Structure
-
+```
 DSA-Java-Semester-3/
-│
 ├── Arrays/
-├── Searching/
-│   ├── LinearSearch/
-│   └── BinarySearch/
-├── LinkedList/
-├── Stack/
-├── Queue/
-├── Recursion/
-├── Sorting/
-├── Trees/
-├── Graphs/
-├── Hashing/
-└── README.md
+├── search/
+├── linked_lists/
+├── stack/
+├── queue/
+└── ...
+```
 
-🎯 Goals
+Each folder contains standalone `.java` files related to that topic.
 
-Build a strong foundation in Data Structures and Algorithms.
+## ▶️ How to Run
 
-Understand how each data structure works internally.
+Clone the repository:
 
-Implement DSA concepts from scratch in Java.
+```bash
+git clone https://github.com/Muhammad-Touseef2/DSA-Java-Semester-3.git
+cd DSA-Java-Semester-3
+```
 
-Practice problem-solving and algorithmic thinking.
+Compile and run any file:
 
-Maintain organized code throughout Semester 3.
+```bash
+javac path/to/File.java
+java path/to/File
+```
 
-Improve Java programming and DSA skills through consistent practice.
+## 🚧 Progress
 
-🛠️ Technologies
+This repository is updated regularly as new topics are covered throughout the semester. Expect ongoing additions and improvements.
 
-Java
+## 🤝 Contributing
 
-Visual Studio Code
+This is primarily a personal learning repository, but suggestions and improvements are welcome — feel free to open an issue or a pull request.
 
-Git & GitHub
+## 👤 Author
 
-📌 Note
+**Muhammad Touseef**
+GitHub: [@Muhammad-Touseef2](https://github.com/Muhammad-Touseef2)
 
-This repository is primarily for my Semester 3 university coursework,
-homework, learning, and personal practice. The code will continue to
-evolve as I learn new DSA concepts and solve more problems.
+## 📄 License
 
-Made by Muhammad Touseef
-
-Learning Data Structures and Algorithms, one concept at a time.
+This project is open-sourced for learning purposes. Feel free to explore, fork, or use it as a reference.
