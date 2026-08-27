@@ -1,5 +1,3 @@
-package queue;
-
 public class LinkedQueue implements Queue {
 
     public static class Node {
