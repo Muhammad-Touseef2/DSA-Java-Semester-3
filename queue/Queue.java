@@ -1,5 +1,3 @@
-package queue;
-
 public interface Queue {
 
     public int size();
